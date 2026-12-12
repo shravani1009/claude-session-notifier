@@ -1,3 +1,5 @@
+<img src="plugins/session-notifier/.claude-plugin/icon.png" width="96" alt="">
+
 # session-notifier
 
 A Claude Code plugin that pops up a Windows notification, with a one-line summary, whenever a session needs you:
@@ -17,14 +19,35 @@ It works in the Claude desktop app and in the terminal. Summaries are made from 
 
 ## Install
 
-From a clone of this repository:
+In any terminal (PowerShell or Command Prompt):
 
 ```powershell
-claude plugin marketplace add C:\path\to\claude-session-notifier
+claude plugin marketplace add OWNER/claude-session-notifier
 claude plugin install session-notifier@session-notifier
 ```
 
-Restart any open sessions so they load the new hooks.
+Then restart Claude Code (or the Claude desktop app) so new sessions load the hooks.
+
+Or in one step, inside a session (Claude Code 2.1.275 or later):
+
+```
+/plugin install session-notifier --marketplace OWNER/claude-session-notifier
+```
+
+To try it from a local copy instead, pass the folder path to `marketplace add`, for example `claude plugin marketplace add C:\code\claude-session-notifier`.
+
+## Update and uninstall
+
+```powershell
+claude plugin marketplace update session-notifier
+claude plugin update session-notifier@session-notifier
+```
+
+```powershell
+claude plugin uninstall session-notifier@session-notifier
+```
+
+Your settings in `%USERPROFILE%\.claude\session-notifier\` are left in place. Delete that folder to remove them too.
 
 ## Mute
 
