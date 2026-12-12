@@ -1,0 +1,15 @@
+{
+  "name": "session-notifier",
+  "owner": { "name": "session-notifier" },
+  "metadata": {
+    "description": "Desktop notifications for Claude Code sessions"
+  },
+  "plugins": [
+    {
+      "name": "session-notifier",
+      "source": "./plugins/session-notifier",
+      "description": "Windows popups with a one-line summary when a session is done, asks a question, needs a permission, or is waiting for your reply.",
+      "version": "0.1.0"
+    }
+  ]
+}

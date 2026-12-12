@@ -1,0 +1,7 @@
+{
+  "name": "session-notifier",
+  "version": "0.1.0",
+  "description": "Windows popups with a one-line summary when a Claude Code session is done, asks a question, needs a permission, or is waiting for your reply.",
+  "license": "MIT",
+  "keywords": ["notifications", "toast", "windows", "hooks", "productivity"]
+}
