@@ -22,7 +22,7 @@ It works in the Claude desktop app and in the terminal. Summaries are made from 
 In any terminal (PowerShell or Command Prompt):
 
 ```powershell
-claude plugin marketplace add OWNER/claude-session-notifier
+claude plugin marketplace add shravani1009/claude-session-notifier
 claude plugin install session-notifier@session-notifier
 ```
 
@@ -31,7 +31,7 @@ Then restart Claude Code (or the Claude desktop app) so new sessions load the ho
 Or in one step, inside a session (Claude Code 2.1.275 or later):
 
 ```
-/plugin install session-notifier --marketplace OWNER/claude-session-notifier
+/plugin install session-notifier --marketplace shravani1009/claude-session-notifier
 ```
 
 To try it from a local copy instead, pass the folder path to `marketplace add`, for example `claude plugin marketplace add C:\code\claude-session-notifier`.

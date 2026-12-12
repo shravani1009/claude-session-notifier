@@ -1,6 +1,6 @@
 {
   "name": "session-notifier",
-  "owner": { "name": "session-notifier" },
+  "owner": { "name": "Shravani Shinde", "url": "https://github.com/shravani1009" },
   "metadata": {
     "description": "Desktop notifications for Claude Code sessions"
   },

@@ -12,7 +12,7 @@ Windows popups for Claude Code. Whenever a session finishes its turn, asks you a
 Inside a Claude Code session (version 2.1.275 or later):
 
 ```
-/plugin install session-notifier --marketplace OWNER/claude-session-notifier
+/plugin install session-notifier --marketplace shravani1009/claude-session-notifier
 ```
 
 Then start a new session.
